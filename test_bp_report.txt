@@ -1,0 +1,51 @@
+Clinical Blood Pressure Report
+Patient: Michael Patel
+MRN: 2025-000123
+Age/Sex: 56/M
+Specimen / Measurement Date: 2025-09-28
+Clinic: Outpatient Cardiology Clinic
+Measurement device: Automated oscillometric cuff (validated)
+Cuff size: Adult standard; arm circumference 32 cm
+Position: Seated, back supported, feet flat on floor, arm at heart level
+Notes: Patient rested 5 minutes before measurements. No caffeine or tobacco 30 minutes prior.
+
+Office Blood Pressure Measurements
+Systolic Blood Pressure 142 mmHg (High)
+Diastolic Blood Pressure 92 mmHg (High)
+Heart Rate 78 bpm (Normal)
+Mean Arterial Pressure 109 mmHg (High)
+Pulse Pressure 50 mmHg (High)
+
+Repeated Office Readings (average of three, 1 minute apart)
+Systolic BP (Reading 1) 145 mmHg (High)
+Diastolic BP (Reading 1) 94 mmHg (High)
+Systolic BP (Reading 2) 140 mmHg (High)
+Diastolic BP (Reading 2) 90 mmHg (High)
+Systolic BP (Reading 3) 142 mmHg (High)
+Diastolic BP (Reading 3) 92 mmHg (High)
+Average Systolic BP 142.3 mmHg (High)
+Average Diastolic BP 92.0 mmHg (High)
+
+Orthostatic Measurements
+Supine Systolic BP 148 mmHg (High)
+Supine Diastolic BP 95 mmHg (High)
+Standing Systolic BP 136 mmHg (High)
+Standing Diastolic BP 88 mmHg (Normal)
+
+Ambulatory / Home Readings (patient-reported)
+Morning Systolic BP 138 mmHg (High)
+Morning Diastolic BP 89 mmHg (High)
+Evening Systolic BP 135 mmHg (High)
+Evening Diastolic BP 86 mmHg (Normal)
+
+Relevant Clinical Data
+Known hypertension: Yes (diagnosed 2018)
+Antihypertensive medications: Lisinopril 10 mg once daily (taken)
+Recent weight 88 kg
+Smoking status: Former smoker (quit 2019)
+Diabetes: No
+Renal impairment: No known CKD
+
+Laboratory / Other
+Serum Creatinine 0.98 mg/dL (Normal)
+Electrolytes: Sodium 139 mmol/L (Normal), Potassium 4.1 mmol/L (Normal)

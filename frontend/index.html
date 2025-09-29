@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Medical Report Simplifier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Medical Report Simplifier</h1>
+    <form id="uploadForm">
+      <label>Select a report (image or text):</label>
+      <input id="fileInput" type="file" name="file" accept=".txt,image/*,application/pdf" required />
+      <button type="submit">Upload & Simplify</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <h2>Result JSON</h2>
+      <pre id="jsonOutput"></pre>
+      <h2>Friendly Summary</h2>
+      <div id="summary"></div>
+      <h3>Explanations</h3>
+      <ul id="explanations"></ul>
+    </div>
+
+    <div id="errors" class="hidden"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
